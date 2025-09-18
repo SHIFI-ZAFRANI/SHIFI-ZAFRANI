@@ -1,0 +1,6 @@
+@PShifi_HostAddress = http://localhost:5296
+
+GET {{PShifi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
